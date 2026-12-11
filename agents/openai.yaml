@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prospecting Agent"
+  short_description: "Find buying signals and review personalized outreach"
+  default_prompt: "Use $prospecting-agent to start or resume my campaign. Ask for any missing product, USPs, target market, and my name and company for the email signature."
